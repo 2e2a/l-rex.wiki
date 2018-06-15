@@ -1,6 +1,6 @@
 # Step-by-step guide: how to create a rating experiment
 
-Setting up an experiment with L-Rex consists of the following steps:
+Setting up a rating experiment with L-Rex consists of the following steps:
 
 [graph]
 
@@ -8,7 +8,7 @@ Setting up an experiment with L-Rex consists of the following steps:
 
 A "study", in L-Rex's terms, is a set of experiments that you want to run together. The materials of all experiments belonging to a study will be presented to the participants within a single questionnaire.
 
-Example to clarify what we mean by "study": _You have a hypothesis on word order and another unrelated hypothesis on case. You create two independent experimental designs with 20 items each to test the hypotheses. You mix the items for the word order experiment with the items for the case experiment and present them all within a single questionnaire. In L-Rex's terms, the two experiments form a single "study"._
+Example to clarify what we mean by "study": _You have a hypothesis on word order and another unrelated hypothesis on case. You create two independent experimental designs with 20 items each to test the hypotheses. You want to mix the items for the word order experiment with the items for the case experiment and present them within a single questionnaire. In L-Rex's terms, the two experiments form a single "study"._
 
 When you create a study, you can set the following properties:
 * The title of the study.
@@ -26,6 +26,8 @@ An "experiment", in L-Rex's terms, is a set of items with a consistent number of
 
 Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not form an experiment with a systematic design themselves. In L-Rex's terms, the additional fillers would nevertheless count as a third "experiment" with one condition per item._
 
+You can create one or more experiments within a study. You need to set a title for each experiment.
+
 ## 3. Add items
 
 ### Adding text items manually
@@ -36,7 +38,7 @@ If you want to use text items, you can type them in manually. To facilitate this
 
 Make sure that your audio files are uploaded to a web space of your choice and publically available. 
 
-You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields.
+You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "Pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields.
 
 ### Adding text/audio items by uploading a CSV file.
 
