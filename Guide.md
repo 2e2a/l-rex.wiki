@@ -45,11 +45,11 @@ As an alternative to adding the items manually, you can upload a file containing
 
 Example of what the CSV file should look like (with ; as delimiter):
 
-    `item;condition;text  
+    item;condition;text  
     1;a;Peter likes Mary.  
     1;b;Peter Mary likes.  
     2;a;John likes Sue.  
-    2;b;John Sue likes.`
+    2;b;John Sue likes.
 
 ### Validating the items
 
