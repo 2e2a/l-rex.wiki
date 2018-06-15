@@ -10,7 +10,7 @@ A "study", in L-Rex's terms, is a set of one or more experiments that you want t
 
 Example to clarify what we mean by "study": _You have a hypothesis on word order and another unrelated hypothesis on case. You create two independent experimental designs with 20 items each to test the hypotheses. They can be combined in such a way that the items of the word order experiment and the case experiment are intermixed and thus serve as fillers for each other. In this case, the two experiments form a single "study"._
 
-The settings for a study include:
+When you create a study, you can set the following properties:
 * The title of the study.
 * The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
 * Rating instructions: Explain to your participants what they have to do in your study.
