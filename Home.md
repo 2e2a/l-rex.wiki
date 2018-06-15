@@ -1,4 +1,4 @@
-Welcome to L-Rex, a free and open-source platform for creating and running rating experiments.
+Welcome to L-Rex, a free and open-source platform for creating and running linguistic rating experiments.
 
 [About L-Rex: why we built it and what it can do](About)
 
