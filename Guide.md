@@ -1,0 +1,84 @@
+# Step-by-step guide: how to create a rating experiment
+
+Setting up an experiment with L-Rex consists of the following steps:
+
+[graph]
+
+## 1. Create a study
+
+A "study", in L-Rex's terms, is a set of one or more experiments that you want to run at once, with their materials presented to the participants within a single questionnaire.
+
+Example to clarify what we mean by "study": _You have a hypothesis on word order and another unrelated hypothesis on case. You create two independent experimental designs with 20 items each to test the hypotheses. They can be combined in such a way that the items of the word order experiment and the case experiment are intermixed and thus serve as fillers for each other. In this case, the two experiments form a single "study"._
+
+The settings for a study include:
+* The title of the study.
+* The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
+* Rating instructions: Explain to your participants what they have to do in your study.
+* Rating question: This text will be displayed above each stimulus. It should be a brief reminder for the participant what they should do on each page of the questionnaire. The same rating question will be used for all experiments within a study.
+* Rating legend: This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale. The same rating legend will be used for all experiments within a study.
+* End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
+* Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
+* Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
+
+## 2. Create an experiment
+
+An "experiment", in L-Rex's terms, is a set of items with a consistent number of conditions per item.
+
+Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include regular fillers/distractors that do not form an experiment with a systematic design themselves. In L-Rex's terms, the additional fillers would nevertheless count as a third "experiment" with one condition per item._
+
+
+## 3. Add items
+
+### Adding text items manually
+
+If you want to use text items, you can type them in manually. To facilitate this, you can use the "pregenerate items" function. It will create empty text fields for the amount of items and conditions that you need.
+
+### Adding links to audio items manually
+
+Make sure that your audio files are uploaded to a web space of your choice and publically available. 
+
+You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields.
+
+### Adding text/audio items by uploading a CSV file.
+
+As an alternative to adding the items manually, you can upload a file containing the texts/links. Your CSV file needs to contain at least the following columns: item number, condition, and content (either a text or a link to an audio file). The following characters can be used as column delimiters: colon, semicolon, comma, space, or tab.
+
+Example of what the CSV file should look like (with ; as delimiter):
+
+    `item;condition;text  
+    1;a;Peter likes Mary.  
+    1;b;Peter Mary likes.  
+    2;a;John likes Sue.  
+    2;b;John Sue likes.`
+
+### Validating the items
+
+After adding the items (either manually or by uploading), they need to be validated for consistency. Click on "Validate", and L-Rex will check whether there is no gap in the item numbering, and whether each item is available in the same number of conditions. 
+
+## 4. Create lists
+
+The next step after adding and validating the items is to distribute them across lists. There are two options:
+* The items can be distributed according to a Latin Square Design, i.e. in such a way that each participant will see each item in exactly one of the conditions, 
+* Or you can choose to present all items in all conditions to each participant.
+
+This is done for each experiment individually.
+
+After this step is completed, you can go back to step 2 and add another experiment to your study. When all experiments are complete, you can proceed to step 5 and create the questionnaires.
+
+## 5. Create questionnaires
+
+A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between two options:
+* You can create fully randomized questionnaires.
+* Our you can create questionnaires without any randozimation. In that case, the items will be presented sequentially according to their item number.
+
+## 6. Publish the study
+
+When the questionnaires are ready, you can publish it and make the link available to your participants. Go to the "Studies" view and click on "Publish" next to the study. Now it will be publically available. Click on "Run" next to the study and then on "User Trials" to find the link to the study. Send this link to your participants, along with the password that you set.
+
+## 7. View/download the results
+
+You can view and/or download the results at any point once at least one participant completed their questionnaire. 
+
+To view the individual results of each participant, go to the "Studies" view and click on "Run" next to the study. Under "User trials", you will find a list of all participants and their results, along with information about the questionnaire version that was presented to them, whether they finished the questionnaire, and which verification code was presented to them at the end. On the same page, you will also find the option to download a current list of the verification codes of all participants who have taken part so far.
+
+To view a summary of the results for each experiment, go to the "Studies" view and click on "Run" next to the study. Under "Results", you will find a result table for each experiment. The results can be aggregated by subject, item, or both. On the same page, you will also find the option to download the complete (non-aggregated) result table as a CSV file.
