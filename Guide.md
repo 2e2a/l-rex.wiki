@@ -24,7 +24,7 @@ When you create a study, you can set the following properties:
 
 An "experiment", in L-Rex's terms, is a set of items with a consistent number of conditions.
 
-Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not form an experiment with a systematic design themselves. In L-Rex's terms, the additional fillers would nevertheless count as a third "experiment" with one condition per item._
+Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not have a systematic design. In L-Rex's terms, the additional fillers would nevertheless count as a third "experiment" with one condition per item._
 
 You can create one or more experiments within a study. You need to set a title for each experiment.
 
