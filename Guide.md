@@ -2,7 +2,7 @@
 
 Setting up a rating experiment with L-Rex consists of the following steps:
 
-[graph]
+![Steps for creating a study in L-Rex](https://raw.githubusercontent.com/2e2a/l-rex/master/doc/lrex-steps.png)
 
 ## 1. Create a study
 
