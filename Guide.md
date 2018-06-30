@@ -14,11 +14,13 @@ When you create a study, you can set the following properties:
 * The title of the study.
 * The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
 * Rating instructions: Explain to your participants what they have to do in your study.
+* ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, name, e-mail-address...), which will be saved along with their data. Otherwise, participation will be anonymous.
 * Rating question: This text will be displayed above each stimulus. It should be a brief reminder for the participant what they should do on each page of the questionnaire. The same rating question will be used for all experiments within a study.
 * Rating legend: This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale. The same rating legend will be used for all experiments within a study.
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
 * Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
+* Rating scale: You have to set the labels of the individual points on your scale. Set the first label (e.g., "1" or "bad"). Then, click on "Add" to set the next label (e.g., "2" or "good"), and so on. Click on "submit" when your scale is complete.
 
 ## 2. Create an experiment
 
@@ -80,6 +82,6 @@ When the questionnaires are ready, you can publish it and make the link availabl
 
 You can view and/or download the results at any point once at least one participant completed their questionnaire. 
 
-To view the individual results of each participant, go to the "Studies" view and click on "Run" next to the study. Under "User trials", you will find a list of all participants and their results, along with information about the questionnaire version that was presented to them, whether they finished the questionnaire, and which verification code was presented to them at the end. On the same page, you will also find the option to download a current list of the verification codes of all participants who have taken part so far.
+To view the individual results of each participant, go to the "Studies" view and click on "Run" next to the study. Under "User trials", you will find a list of all participants and their results, along with information about the questionnaire version that was presented to them, whether they finished the questionnaire, and a verification code that was presented to them at the end. On the same page, you will also find the option to download a current list of the verification codes of all participants who have taken part so far (these codes can e.g. be used for the purpose of participation rewards, without the need to save a personal ID along with the data).
 
 To view a summary of the results for each experiment, go to the "Studies" view and click on "Run" next to the study. Under "Results", you will find a result table for each experiment. The results can be aggregated by subject, item, or both. On the same page, you will also find the option to download the complete (non-aggregated) result table as a CSV file.
