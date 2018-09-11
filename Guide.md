@@ -67,7 +67,7 @@ In addition, you can optionally provide individual questions, scale labels, and 
 
 After adding the items (either manually or by uploading), they need to be validated for consistency. Click on "Validate", and L-Rex will check whether there is no gap in the item numbering, and whether each item is available in the same number of conditions. 
 
-## 4. Create lists
+## 5. Create lists
 
 The next step after adding and validating the items is to distribute them across lists. There are two options:
 * The items can be distributed according to a Latin Square Design, i.e. in such a way that each participant will see each item in exactly one of the conditions, 
@@ -77,17 +77,17 @@ This is done for each experiment individually.
 
 After this step is completed, you can go back to step 2 and add another experiment to your study. When all experiments are complete, you can proceed to step 5 and create the questionnaires.
 
-## 5. Create questionnaires
+## 6. Create questionnaires
 
 A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between two options:
 * You can create fully randomized questionnaires.
 * Our you can create questionnaires without any randozimation. In that case, the items will be presented sequentially according to their item number.
 
-## 6. Publish the study
+## 7. Publish the study
 
 When the questionnaires are ready, you can publish it and make the link available to your participants. Go to the "Studies" view and click on "Publish" next to the study. Now it will be publically available. Click on "Run" next to the study and then on "User Trials" to find the link to the study. Send this link to your participants, along with the password that you set.
 
-## 7. View/download the results
+## 8. View/download the results
 
 You can view and/or download the results at any point once at least one participant completed their questionnaire. 
 
