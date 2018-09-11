@@ -15,14 +15,21 @@ When you create a study, you can set the following properties:
 * The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
 * Rating instructions: Explain to your participants what they have to do in your study.
 * ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, name, e-mail-address...), which will be saved along with their data. Otherwise, participation will be anonymous.
-* Rating question: This text will be displayed above each stimulus. It should be a brief reminder for the participant what they should do on each page of the questionnaire. The same rating question will be used for all experiments within a study.
-* Rating legend: This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale. The same rating legend will be used for all experiments within a study.
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
 * Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
-* Rating scale: You have to set the labels of the individual points on your scale. Set the first label (e.g., "1" or "bad"). Then, click on "Add" to set the next label (e.g., "2" or "good"), and so on. Click on "submit" when your scale is complete.
 
-## 2. Create an experiment
+## 2. Add questions
+
+After creating the study, set one or more questions that will be displayed along with each stimulus. For each question, you will need set the following properties:
+* Question: The question text that will be displayed, e.g. "How acceptable is this sentence?" or "Is this grammatical?"
+* Scale labels: The answer options that your participants can select in response to the question. They have to be separated by commas, e.g. "1,2,3,4,5" or "yes,no".
+* Legend: This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
+Click on "Submit" to save a question and "Add" to provide another question.
+
+By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see section on adding items for details.
+
+## 3. Create an experiment
 
 An "experiment", in L-Rex's terms, is a set of items with a consistent number of conditions.
 
@@ -30,17 +37,17 @@ Example to clarify what we mean by "experiment": _You have created 20 items, eac
 
 You can create one or more experiments within a study. You need to set a title for each experiment.
 
-## 3. Add items
+## 4. Add items
 
 ### Adding text items manually
 
-If you want to use text items, you can type them in manually. To facilitate this, you can use the "pregenerate items" function. It will create empty text fields for the amount of items and conditions that you need.
+If you want to use text items, you can type them in manually. To facilitate this, you can use the "pregenerate items" function. It will create empty text fields for the amount of items and conditions that you need. If you want to adjust the question(s) or rating scale for individual items, use "Customize questions".
 
 ### Adding links to audio items manually
 
 Make sure that your audio files are uploaded to a web space of your choice and publically available. 
 
-You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "Pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields.
+You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "Pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields. If you want to adjust the question(s) or rating scale for individual items, use "Customize questions".
 
 ### Adding text/audio items by uploading a CSV file.
 
@@ -53,6 +60,8 @@ Example of what the CSV file should look like (with ; as delimiter):
     1;b;Peter Mary likes.  
     2;a;John likes Sue.  
     2;b;John Sue likes.
+
+In addition, you can optionally provide individual questions, scale labels, and legends for each item by adding further columns.
 
 ### Validating the items
 
