@@ -13,7 +13,7 @@ Example to clarify what we mean by "study": _You have a hypothesis on word order
 When you create a study, you can set the following properties:
 * The title of the study.
 * The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
-* Rating instructions: Explain to your participants what they have to do in your study.
+* Instructions: Explain to your participants what they have to do in your study.
 * ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, name, e-mail-address...), which will be saved along with their data. Otherwise, participation will be anonymous.
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
