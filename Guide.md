@@ -13,13 +13,14 @@ Example to clarify what we mean by "study": _You have a hypothesis on word order
 When you create a study, you can set the following properties:
 * The title of the study.
 * The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
-* Instructions: Explain to your participants what they have to do in your study.
+* Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
 * ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, name, e-mail-address...), which will be saved along with their data. Otherwise, participation will be anonymous.
+* Participation code: Enable this option if you want to generate an individual verification code that will be displayed to participants after completing the questionnaire. These codes can be used for the purpose of participation rewards, without the need to save a personal ID along with the data.
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
-* Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
 
-## 2. Add questions
+
+## 2. Add questions and task instructions
 
 After creating the study, set one or more questions that will be displayed along with each stimulus. For each question, you will need set the following properties:
 * Question: The question text that will be displayed, e.g. "How acceptable is this sentence?" or "Is this grammatical?"
@@ -28,6 +29,9 @@ After creating the study, set one or more questions that will be displayed along
 Click on "Submit" to save a question and "Add" to provide another question.
 
 By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see section on adding items for details.
+
+You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire.
+
 
 ## 3. Create an experiment
 
@@ -75,22 +79,23 @@ The next step after adding and validating the items is to distribute them across
 
 This is done for each experiment individually.
 
-After this step is completed, you can go back to step 2 and add another experiment to your study. When all experiments are complete, you can proceed to step 5 and create the questionnaires.
+After this step is completed, you can go back to step 3 and add another experiment to your study. When all experiments are complete, you can proceed to step 6 and create the questionnaires.
 
 ## 6. Create questionnaires
 
-A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between two options:
-* You can create fully randomized questionnaires.
+A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
+* Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
+* Randomization: the order of items will be fully random.
 * Our you can create questionnaires without any randozimation. In that case, the items will be presented sequentially according to their item number.
 
 ## 7. Publish the study
 
-When the questionnaires are ready, you can publish it and make the link available to your participants. Go to the "Studies" view and click on "Publish" next to the study. Now it will be publically available. Click on "Run" next to the study and then on "User Trials" to find the link to the study. Send this link to your participants, along with the password that you set.
+When the questionnaires are ready, you can publish it and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available. You will find the link to the study in the "Status" box. Send this link to your participants, along with the password that you set.
 
 ## 8. View/download the results
 
 You can view and/or download the results at any point once at least one participant completed their questionnaire. 
 
-To view the individual results of each participant, go to the "Studies" view and click on "Run" next to the study. Under "User trials", you will find a list of all participants and their results, along with information about the questionnaire version that was presented to them, whether they finished the questionnaire, and a verification code that was presented to them at the end. On the same page, you will also find the option to download a current list of the verification codes of all participants who have taken part so far (these codes can e.g. be used for the purpose of participation rewards, without the need to save a personal ID along with the data).
+The summarized results can be aggregated by subject, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
 
-To view a summary of the results for each experiment, go to the "Studies" view and click on "Run" next to the study. Under "Results", you will find a result table for each experiment. The results can be aggregated by subject, item, or both. On the same page, you will also find the option to download the complete (non-aggregated) result table as a CSV file.
+In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, whether they finished the questionnaire, and (if available) the verification code that was presented to them at the end. 
