@@ -6,8 +6,8 @@ You can quickly set up your experiment with L-Rex if it has the following proper
 
 * ...your stimuli are texts or audio files.
 * ...the rating is binary or on an n-point scale (e.g., a scale from 1-5).
-* ...you want to distribute the stimuli using a Latin Square Design (or present all stimuli to all participants).
-* ...you want to present your stimuli in fully randomized order (or unrandomized).
+* ...you want to distribute the stimuli using a Latin Square Design or present all stimuli to all participants.
+* ...you want to present your stimuli in pseudo-randomized, fully randomized, or unrandomized order.
 
 Most existing tools for creating and running experiments in the human sciences can accommodate a wider variety of tasks, stimuli types, and presentation modes. This higher flexibility can in turn come at the cost that setting up each experiments takes time, requires programming skills from the experimenter, and is potentially prone to error.
 
