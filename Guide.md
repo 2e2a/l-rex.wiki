@@ -22,10 +22,10 @@ When you create a study, you can set the following properties:
 
 ## 2. Add questions and task instructions
 
-After creating the study, set one or more questions that will be displayed along with each stimulus. For each question, you will need set the following properties:
+After creating the study, set one or more questions that will be displayed along with each stimulus. For each question, you can set the following properties:
 * Question: The question text that will be displayed, e.g. "How acceptable is this sentence?" or "Is this grammatical?"
 * Scale labels: The answer options that your participants can select in response to the question. They have to be separated by commas, e.g. "1,2,3,4,5" or "yes,no".
-* Legend: This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
+* Legend (optional): This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
 Click on "Submit" to save a question and "Add" to provide another question.
 
 By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see section on adding items for details.
@@ -86,7 +86,7 @@ After this step is completed, you can go back to step 3 and add another experime
 A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
 * Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
 * Randomization: the order of items will be fully random.
-* Our you can create questionnaires without any randozimation. In that case, the items will be presented sequentially according to their item number.
+* Our you can create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
 
 ## 7. Publish the study
 
