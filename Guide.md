@@ -27,7 +27,7 @@ After creating the study, set one or more questions that will be displayed along
 * Legend (optional): This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
 Click on "Submit" to save a question and "Add" to provide another question.
 
-By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see section on adding items for details.
+By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see [section on adding items](https://github.com/2e2a/l-rex/wiki/Guide#4-add-items) for details.
 
 You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optinally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text.
 
@@ -68,7 +68,7 @@ In addition, you can optionally provide individual questions, scale labels, and 
 
 ### Validating the items
 
-After adding the items (either manually or by uploading), they need to be validated for consistency. Click on "Validate", and L-Rex will check whether there is no gap in the item numbering, and whether each item is available in the same number of conditions. 
+After adding items manually, they need to be validated for consistency. Click on "Validate", and L-Rex will check whether there is no gap in the item numbering, and whether each item is available in the same number of conditions. After uploading items via a CSV file, validation will take place automatically.
 
 ## 5. Create lists
 
@@ -85,11 +85,13 @@ After this step is completed, you can go back to step 3 and add another experime
 A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
 * Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
 * Randomization: the order of items will be fully random.
-* Our you can create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
+* You can also create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
 
-## 7. Publish the study
+## 7. Test and publish the study
 
-When the questionnaires are ready, you can publish it and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available. You will find the link to the study in the "Status" box. Send this link to your participants, along with the password that you set.
+When the questionnaires are ready, you can test the study using the "Test link" in the "Status" box. Test trials will be saved, but not included in the final result files for download.
+
+After testing, you can publish the study and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available and you will find a "Participant link" in the "Status" box. Send this link to your participants (along with the password, if you set one).
 
 ## 8. View/download the results
 
@@ -97,4 +99,4 @@ You can view and/or download the results at any point once at least one particip
 
 The summarized results can be aggregated by subject, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
 
-In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, whether they finished the questionnaire, and (if available) the verification code that was presented to them at the end. 
+In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, and the questionnaire status (created = the participant has started the questionnaire but has not provided any rating yet; started = the participant has provided at least one rating; finished = the participant has completed the questionnaire; abandoned = the participant provided at least one rating but was inactive for more than an hour).
