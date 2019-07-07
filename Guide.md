@@ -8,7 +8,7 @@ Setting up a rating experiment with L-Rex consists of the following steps:
 
 A "study", in L-Rex's terms, is a set of experiments that you want to run together. The materials of all experiments belonging to a study will be presented to the participants within a single questionnaire.
 
-Example to clarify what we mean by "study": _You have a hypothesis on word order and another unrelated hypothesis on case. You create two independent experimental designs with 20 items each to test the hypotheses. You want to mix the items for the word order experiment with the items for the case experiment and present them within a single questionnaire. In L-Rex's terms, the two experiments form a single "study"._
+Example to clarify what we mean by "study": _You have two hypotheses. You create two independent experimental designs with 20 items each to test the hypotheses. You want to mix the two item sets and present them within a single questionnaire. In L-Rex's terms, the two experiments form a single "study"._
 
 When you create a study, you can set the following properties:
 * The title of the study.
