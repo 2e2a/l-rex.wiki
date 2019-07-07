@@ -1,11 +1,23 @@
 # Blocks
 
-If you want to divide your questionnaires into two or more parts, you can use blocks. This will allow to specify for each item individually in which questionnaire part it should appear. Blocks can for example be useful if you want to divide your experiment into a training phase and a critical phase, or if you want to add a series of example items at the beginning of the questionnaire.
+If you want to divide your questionnaires into two or more parts, you can use blocks. You will find this option under "Advanced settings". Enabling blocks will allow to specify for each item individually in which questionnaire part it should appear. Blocks can for example be useful if you want to divide your experiment into a training phase and a critical phase, or if you want to add a series of example items at the beginning of the questionnaire.
 
-When adding items manually to an experiment, you can specify the number of the block to which the item belongs. When uploading items via a CSV file, the file can include a column in which the block number is specified for each item. As soon as there are at least two items with different block numbers, the blocks will be created accordingly when generating the questionnaires. For example, if you want to present three introductory examples at the beginning of your questionnaire, and then the rest of the materials, you should set the block number to 1 for the example items and to 2 for all other items and fillers.
+## Setting block per experiment
 
-You can adjust the randomization setting for each block individually, and you can add instructions that will be presented at the beginning of each block.
+When blocks are enabled and you create an experiment, you will be able to set a block for all its items. For example, if you want to present a training phase at the beginning of your questionnaire, and then the rest of the materials, you should set the block number to 1 for the "training phase" experiment and to 2 for all other experiments.
 
-# Custom item lists
+## Setting block per item
 
-Instead of using a Latin Square Design or presenting all items to all participants, you can also specify your own distribution across lists. To do this, use the "Upload custom CSV" function instead of "Generate lists".
+Instead of assigning a block to an entire experiment, you can also do that for individual items. When adding items manually to an experiment, you can specify the block to which the item belongs. When uploading items via a CSV file, the file can include a column in which the block number is specified for each item. 
+
+## Special case: examples
+
+It is often useful to include a number of examples at the beginning of the experiment to illustrate the task. When blocks are enabled and you create an experiment, you will have the option to mark it as "examples". Its items will then automatically be assigned to block -1 and will precede all other materials.
+
+## Block randomization and block instructions
+
+When blocks are enabled and you generate questionnaires, you can adjust the randomization setting for each block individually. You will also be able to add block instructions that will be presented at the beginning of each block.
+
+# Custom item lists and questionnaires
+
+Instead of using a Latin Square Design or presenting all items to all participants, you can also specify your own distribution across lists. To do this, use the "Upload custom CSV" function instead of "Generate lists". The same option exists for uploading custom questionnaire lists instead of generating them.
