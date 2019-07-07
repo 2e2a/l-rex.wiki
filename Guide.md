@@ -36,9 +36,15 @@ You will also have to specify the task instructions: explain to your participant
 
 An "experiment", in L-Rex's terms, is a set of items with a consistent number of conditions.
 
-Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not have a systematic design. In L-Rex's terms, the additional fillers would nevertheless count as a third "experiment" with one condition per item._
+Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not have a systematic design. In L-Rex's terms, the additional fillers would count as a third "experiment" with one condition per item._
 
 You can create one or more experiments within a study. You need to set a title for each experiment.
+
+### Special types of experiments
+
+There are two special types of experiment: 
+* Fillers: When creating a filler/distractor experiment, you can mark it as such. This setting will be relevant if you want to pseudo-randomize the questionnaires.
+* Examples: You might want to present some special items to illustrate the task at the beginning of the experiment. To enable the "example" experiment type, you will need to use [blocks (advanced feature)](https://github.com/2e2a/l-rex/wiki/Advanced-features#blocks).
 
 ## 4. Add items
 
