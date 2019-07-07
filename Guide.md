@@ -12,10 +12,9 @@ Example to clarify what we mean by "study": _You have a hypothesis on word order
 
 When you create a study, you can set the following properties:
 * The title of the study.
-* The item type: Your items can either be in plain text form or audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
-* Password: You have to set a password for your study. The participants will need to enter the password to access the questionnaire.
-* ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, name, e-mail-address...), which will be saved along with their data. Otherwise, participation will be anonymous.
-* Participation code: Enable this option if you want to generate an individual verification code that will be displayed to participants after completing the questionnaire. These codes can be used for the purpose of participation rewards, without the need to save a personal ID along with the data.
+* The item type: Your items can either be (i) plain text, (ii) rich text with mark down (allowing for special formatting like italics or boldface) or (iii) audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
+* Password: You can set a password for your study. The participants will need to enter the password to access the questionnaire.
+* ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, a code, a name).
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
 
@@ -30,7 +29,7 @@ Click on "Submit" to save a question and "Add" to provide another question.
 
 By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see section on adding items for details.
 
-You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire.
+You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optinally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text.
 
 
 ## 3. Create an experiment
