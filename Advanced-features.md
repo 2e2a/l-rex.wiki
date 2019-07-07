@@ -21,3 +21,7 @@ When blocks are enabled and you generate questionnaires, you can adjust the rand
 # Custom item lists and questionnaires
 
 Instead of using a Latin Square Design or presenting all items to all participants, you can also specify your own distribution across lists. To do this, use the "Upload custom CSV" function instead of "Generate lists". The same option exists for uploading custom questionnaire lists instead of generating them.
+
+# Randomizing question order
+
+If you specify multiple questions for your study, they will always be presented in the same order by default. If you want to randomize presentation order, you will find this option under "Advanced settings". More specifically, presentation order will not be fully random, but it will be ensured that each possible order will occur the same number of times (to extent this is possible, depending on number of questions and stimuli).
