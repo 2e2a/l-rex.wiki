@@ -94,7 +94,7 @@ A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an indiv
 
 ## 7. Test and publish the study
 
-When the questionnaires are ready, you can test the study using the "Test link" in the "Status" box. Test trials will be saved, but not included in the final result files for download.
+When the questionnaires are ready, you can test the study using the "link for testing" in the "Status" box. Test trials will be saved, but not included in the final result files for download. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
 
 After testing, you can publish the study and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available and you will find a "link for participants" in the "Status" box. Send this link to your participants (along with the password, if you set one).
 
