@@ -6,13 +6,11 @@ Setting up a rating experiment with L-Rex consists of the following steps:
 
 ## 1. Create a study
 
-A "study", in L-Rex's terms, is a set of experiments that you want to run together. The materials of all experiments belonging to a study will be presented to the participants within a single questionnaire.
-
-Example to clarify what we mean by "study": _You have two hypotheses. You create two independent experimental designs with 20 items each to test the hypotheses. You want to mix the two item sets and present them within a single questionnaire. In L-Rex's terms, the two experiments form a single "study"._
-
-When you create a study, you can set the following properties:
+When you create a study, you have to set the following properties:
 * The title of the study.
 * The item type: Your items can either be (i) plain text, (ii) rich text with mark down (allowing for special formatting like italics or boldface) or (iii) audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
+
+Additionally, you can also use the following optional settings:
 * Password: You can set a password for your study. The participants will need to enter the password to access the questionnaire.
 * ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, a code, a name).
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
@@ -32,19 +30,21 @@ By default, the same question texts, scale labels, and legends will be displayed
 You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optinally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text.
 
 
-## 3. Create an experiment
+## 3. Create materials
 
-An "experiment", in L-Rex's terms, is a set of items with a consistent number of conditions.
+You can add one or more sets of materials to your study (e.g., a set of critical items and a set of fillers/distractors). Each set needs to be consistent with respect the number of items and conditions: within a set of materials, every item set needs to be present in the same number of conditions (e.g., "1a, 1b, 2a, 2b"). 
 
-Example to clarify what we mean by "experiment": _You have created 20 items, each in four conditions, for your word order hypothesis; and you have created 20 items, each in two conditions, for your case hypothesis. These are two "experiments". You might additionally want to include fillers/distractors that do not have a systematic design. In L-Rex's terms, the additional fillers would count as a third "experiment" with one condition per item._
+When creating a set of materials, you have to decide how they will be distributed among participants. There are two options:
+* The items can be distributed according to a Latin Square Design, i.e. in such a way that each participant will see each item in exactly one of the conditions, 
+* or you can choose to present all items in all conditions to each participant.
 
-You can create one or more experiments within a study. You need to set a title for each experiment.
+You can decide this for each set of materials individually.
 
 ### Special types of experiments
 
 There are two special types of experiment: 
-* Fillers: When creating a filler/distractor experiment, you can mark it as such. This setting will be relevant if you want to pseudo-randomize the questionnaires.
-* Examples: You might want to present some special items to illustrate the task at the beginning of the experiment. To enable the "example" experiment type, you will need to use [blocks (advanced feature)](https://github.com/2e2a/l-rex/wiki/Advanced-features#blocks).
+* Fillers: When creating a set of filler/distractor items, you can mark them as such. This setting will be relevant if you want to pseudo-randomize the questionnaires.
+* Examples: You might want to present some special items to illustrate the task at the beginning of the experiment, preceding all other materials. To enable the "example" experiment type, you will need to use [blocks (advanced feature)](https://github.com/2e2a/l-rex/wiki/Advanced-features#blocks).
 
 ## 4. Add items
 
@@ -72,19 +72,18 @@ Example of what the CSV file should look like (with ; as delimiter):
 
 In addition, you can optionally provide individual questions, scale labels, and legends for each item by adding further columns.
 
-### Validating the items
+## 5. Validate the items and create lists
 
-After adding items manually, they need to be validated for consistency. Click on "Validate", and L-Rex will check whether there is no gap in the item numbering, and whether each item is available in the same number of conditions. After uploading items via a CSV file, validation will take place automatically.
+After adding items manually, they need to be validated for consistency. Click on "Validate / create lists". L-Rex will check the following:
+* whether there is no gap in the numbering of the items
+* whether all items are available in the same conditions
+* whether any of the stimuli are identical (which can be intended, this is just a warning in case an item was duplicated by accident)
 
-## 5. Create lists
+Then, lists will be created according to your setting for the set of materials (Latin-Square Design or presenting all conditions to all participants). Check whether the lists were created correctly.
 
-The next step after adding and validating the items is to distribute them across lists. There are two options:
-* The items can be distributed according to a Latin Square Design, i.e. in such a way that each participant will see each item in exactly one of the conditions, 
-* Or you can choose to present all items in all conditions to each participant.
+After uploading items via a CSV file, validation and creation of lists will take place automatically.
 
-This is done for each experiment individually.
-
-After this step is completed, you can go back to step 3 and add another experiment to your study. When all experiments are complete, you can proceed to step 6 and create the questionnaires.
+After this step is completed, you can go back to step 3 and add another set of materials to your study. When all materials are complete, you can proceed to step 6 and create the questionnaires.
 
 ## 6. Create questionnaires
 
@@ -97,7 +96,7 @@ A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an indiv
 
 When the questionnaires are ready, you can test the study using the "Test link" in the "Status" box. Test trials will be saved, but not included in the final result files for download.
 
-After testing, you can publish the study and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available and you will find a "Participant link" in the "Status" box. Send this link to your participants (along with the password, if you set one).
+After testing, you can publish the study and make the link available to your participants. Go to the main view of your study an click on "Publish" below the study title. Now it will be publically available and you will find a "link for participants" in the "Status" box. Send this link to your participants (along with the password, if you set one).
 
 ## 8. View/download the results
 
