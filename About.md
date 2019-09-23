@@ -9,6 +9,6 @@ You can quickly set up your experiment with L-Rex if it has the following proper
 * ...you want to distribute the stimuli using a Latin Square Design or present all stimuli to all participants.
 * ...you want to present your stimuli in pseudo-randomized, fully randomized, or unrandomized order.
 
-Most existing tools for creating and running experiments in the human sciences can accommodate a wider variety of tasks, stimuli types, and presentation modes. This higher flexibility can in turn come at the cost that setting up each experiments takes time, requires programming skills from the experimenter, and is potentially prone to error.
+Most existing tools for creating and running experiments in the human sciences can accommodate a wider variety of tasks, stimuli types, and presentation modes. This higher flexibility can in turn come at the cost that setting up an experiment takes time, requires programming skills from the experimenter, and is potentially prone to error.
 
 L-Rex is more limited in what it can do, but if that happens to be what you need (rating experiments with an n-point scale), setting up an experiment is relatively quick, easy, and error-proof.
