@@ -8,7 +8,7 @@ Setting up a rating experiment with L-Rex consists of the following steps:
 
 When you create a study, you have to set the following properties:
 * The title of the study.
-* The item type: Your items can either be (i) plain text, (ii) rich text with mark down (allowing for special formatting like italics or boldface) or (iii) audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
+* The item type: Your items can either be (i) plain text, (ii) rich text with [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) (allowing for special formatting like italics or boldface) or (iii) audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
 
 Additionally, you can also use the following optional settings:
 * Password: You can set a password for your study. The participants will need to enter the password to access the questionnaire.
@@ -23,11 +23,11 @@ After creating the study, set one or more questions that will be displayed along
 * Question: The question text that will be displayed, e.g. "How acceptable is this sentence?" or "Is this grammatical?"
 * Scale labels: The answer options that your participants can select in response to the question. They have to be separated by commas, e.g. "1,2,3,4,5" or "yes,no".
 * Legend (optional): This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
-Click on "Submit" to save a question and "Add" to provide another question.
+Click on "Add" to provide another question.
 
 By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see [section on adding items](https://github.com/2e2a/l-rex/wiki/Guide#4-add-items) for details.
 
-You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optinally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text.
+You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optionally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text (allowing for special formatting like italics or boldface).
 
 
 ## 3. Create materials
@@ -58,6 +58,10 @@ Make sure that your audio files are uploaded to a web space of your choice and p
 
 You can include them in the experiment by adding a link to each audio file. If you want to add them manually, you can use the "Pregenerate items" function. It will create empty fext fields for the amount of items and conditions that you need, and you can copy the corresponding links to the text fields. If you want to adjust the question(s) or rating scale for individual items, use "Customize questions".
 
+It is possible to have more than one audio link per item. In this case, enter the URLs separated by commas.
+
+Additionally, you can also provide a description for each audio item (optional), which will be presented above the audio file(s). You can use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) for special formatting.
+
 ### Adding text/audio items by uploading a CSV file.
 
 As an alternative to adding the items manually, you can upload a file containing the texts/links. Your CSV file needs to contain at least the following columns: item number, condition, and content (either a text or a link to an audio file). The following characters can be used as column delimiters: colon, semicolon, comma, space, or tab.
@@ -70,7 +74,7 @@ Example of what the CSV file should look like (with ; as delimiter):
     2;a;John likes Sue.  
     2;b;John Sue likes.
 
-In addition, you can optionally provide individual questions, scale labels, and legends for each item by adding further columns.
+In addition, you can optionally provide individual questions, scale labels, and legends for each item by adding further columns. For audio items, you can also provide a column for the description.
 
 ## 5. Validate the items and create lists
 
@@ -87,7 +91,7 @@ After this step is completed, you can go back to step 3 and add another set of m
 
 ## 6. Create questionnaires
 
-A "questionnaire", in L-Rex's term, is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
+A questoinnaire is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
 * Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
 * Randomization: the order of items will be fully random.
 * You can also create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
