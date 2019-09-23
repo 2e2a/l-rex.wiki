@@ -21,7 +21,8 @@ Additionally, you can also use the following optional settings:
 
 After creating the study, set one or more questions that will be displayed along with each stimulus. For each question, you can set the following properties:
 * Question: The question text that will be displayed, e.g. "How acceptable is this sentence?" or "Is this grammatical?"
-* Scale labels: The answer options that your participants can select in response to the question. They have to be separated by commas, e.g. "1,2,3,4,5" or "yes,no".
+* Scale labels: The answer options that your participants can select in response to the question. They have to be separated by commas, e.g. "1,2,3,4,5" or "yes,no".  
+You can choose to randomize the order in which the scale values are presented (not recommended for standard scales, but can sometimes be useful for certain types of forced-choice questions).
 * Legend (optional): This text will be displayed under the rating scale of each stimulus. It should be a brief reminder for the participant how they should interpret the rating scale.
 Click on "Add" to provide another question.
 
