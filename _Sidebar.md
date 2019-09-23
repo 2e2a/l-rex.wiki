@@ -9,3 +9,7 @@ Navigation
   * [5. Create lists](https://github.com/2e2a/l-rex/wiki/Guide#5-create-lists)
   * [6. Create questionnaires](https://github.com/2e2a/l-rex/wiki/Guide#6-create-questionnaires)
 * [Advanced features](https://github.com/2e2a/l-rex/wiki/Advanced-features)
+  * [1. Blocks](https://github.com/2e2a/l-rex/wiki/Advanced-features#1-blocks)
+  * [2. Custom lists and questionnaires](https://github.com/2e2a/l-rex/wiki/Advanced-features#2-custom-item-lists-and-questionnaires)
+  * [3. Randomizing question order](https://github.com/2e2a/l-rex/wiki/Advanced-features#3-randomizing-question-order)
+  * [4. Feedback](https://github.com/2e2a/l-rex/wiki/Advanced-features#4-feedback)
