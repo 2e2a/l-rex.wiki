@@ -109,4 +109,4 @@ You can view and/or download the results at any point once at least one particip
 
 The summarized results can be aggregated by subject, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
 
-In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, and the questionnaire status (created = the participant has started the questionnaire but has not provided any rating yet; started = the participant has provided at least one rating; finished = the participant has completed the questionnaire; abandoned = the participant provided at least one rating but was inactive for more than an hour).
+In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, and the questionnaire status (how many of the questions are already answered).
