@@ -5,7 +5,7 @@ L-Rex is designed for experiments in which participants are asked to rate stimul
 You can quickly set up your experiment with L-Rex if it has the following properties:
 
 * ...your stimuli are texts or audio files.
-* ...the rating is binary or on an n-point scale (e.g., a scale from 1-5).
+* ...participants choose one of several responses (e.g., binary or ordinal ratings).
 * ...you want to distribute the stimuli using a Latin Square Design or present all stimuli to all participants.
 * ...you want to present your stimuli in pseudo-randomized, fully randomized, or unrandomized order.
 
