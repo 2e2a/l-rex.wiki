@@ -92,7 +92,7 @@ After this step is completed, you can go back to step 3 and add another set of m
 
 ## 6. Create questionnaires
 
-A questoinnaire is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
+A questionnaire is the ordered list of stimuli that an individual participant will see. The questionnaires will be generated automatically when you click on "Generate questionnaires". You can choose between three options:
 * Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
 * Randomization: the order of items will be fully random.
 * You can also create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
