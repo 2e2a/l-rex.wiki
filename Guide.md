@@ -41,13 +41,17 @@ When creating a set of materials, you have to decide how they will be distribute
 
 You can decide this for each set of materials individually.
 
-### Special types of experiments
+### Special types of material sets
 
-There are two special types of experiment: 
-* Fillers: When creating a set of filler/distractor items, you can mark them as such. This setting will be relevant if you want to pseudo-randomize the questionnaires.
-* Examples: You might want to present some special items to illustrate the task at the beginning of the experiment, preceding all other materials. To enable the "example" experiment type, you will need to use [blocks (advanced feature)](https://github.com/2e2a/l-rex/wiki/Advanced-features#blocks).
+There are two special types of material sets: 
+* Fillers: When creating a set of filler/distractor materials, you can mark them as such. This setting will be relevant if you want to pseudo-randomize the questionnaires.
+* Examples: You might want to present some special stimuli to illustrate the task at the beginning of the experiment, preceding all other materials. To enable the "example" experiment type, you will need to use [blocks (advanced feature)](https://github.com/2e2a/l-rex/wiki/Advanced-features#blocks).
 
 ## 4. Add items
+
+### General restrictions
+
+Items need to be consecutively numbered, starting with 1. Condition labels can be any string of characters/numbers (e.g., "a", "b", "c" / "cond1", "cond2", "cond3" etc.).
 
 ### Adding text items manually
 
@@ -96,6 +100,8 @@ A questionnaire is the ordered list of stimuli that an individual participant wi
 * Pseudo-randomization: L-Rex will attempt to order the items in such a way that (i) two items of the same experiment do not follow each other directly (with the exception of experiments marked as fillers), and (ii) after an item of experiment E in condition C was presented, the next item of experiment E that the participant will see will not be in condition C.
 * Randomization: the order of items will be fully random.
 * You can also create questionnaires without any randomization. In that case, the items will be presented sequentially according to their item number.
+
+If you choose pseudo-randomization or randomization, L-Rex will generate four (pseudo-)randomized permutations per questionnaire version required by the design. For example, three conditions distributed in a Latin square design will require three questionnaire versions, and thus a total of 12 questionnaires will be generated (4x3 = 12).
 
 ## 7. Test and publish the study
 
