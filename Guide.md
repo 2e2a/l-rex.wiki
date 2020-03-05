@@ -51,7 +51,8 @@ There are two special types of material sets:
 
 ### General restrictions
 
-Items need to be consecutively numbered, starting with 1. Condition labels can be any string of characters/numbers (e.g., "a", "b", "c" / "cond1", "cond2", "cond3" etc.).
+Items need to be numbered consecutively, starting with 1.  
+Condition labels can be any string of characters/numbers (e.g., "a", "b", "c" / "cond1", "cond2", "cond3" etc.).
 
 ### Adding text items manually
 
