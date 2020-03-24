@@ -1,8 +1,19 @@
 # Step-by-step guide: how to create a rating experiment
 
-Setting up a rating experiment with L-Rex consists of the following steps:
+Creating and running a study in L-Rex is divided into three main phases: **draft / published / finished**.
 
-![Steps for creating a study in L-Rex](https://raw.githubusercontent.com/2e2a/l-rex/master/doc/lrex-steps.png)
+When you create a new study, it will have **draft** status at first. In the drafting phase, you set up your study, which consists of the following main steps:
+* Setting the task, instructions, and general study options
+* Adding materials
+* Generating questionnaires
+
+You will find more information on the individual steps below in this Wiki. You will also find suggestions for required and optional steps on the dashboard of your study.
+
+After setting up and testing your study, you can set its status from draft to **published**. Now it will be publically available and you can send out the link and collect results from participants.
+
+When you have collected the desired amount of data, you can set the study status to **finished**. It will not be publically available anymore and you can download everything you need. The final step is archiving the study.
+
+You can always go back to a prior phase if you need to adjust something. Depending on the progress of your study, this can require interim saving and removing of the current results (prompted by a warning) to avoid creating inconsistencies by post-hoc changes.
 
 ## 1. Create a study
 
@@ -35,7 +46,7 @@ You can also add one or more demographic questions (e.g., for age, native langua
 
 ## 3. Create materials
 
-You can add one or more sets of materials to your study (e.g., a set of critical items and a set of fillers/distractors). Each set needs to be consistent with respect the number of items and conditions: within a set of materials, every item set needs to be present in the same number of conditions (e.g., "1a, 1b, 2a, 2b"). 
+You can add one or more sets of materials to your study (e.g., a set of critical items and a set of fillers/distractors). Each set needs to be consistent with respect the number of items and conditions: within a set of materials, every item needs to be present in the same number of conditions (e.g., valid: "1a, 1b, 2a, 2b"; invalid: "1a, 2a, 2b"). 
 
 When creating a set of materials, you have to decide how they will be distributed among participants. There are two options:
 * The items can be distributed according to a Latin Square Design, i.e. in such a way that each participant will see each item in exactly one of the conditions, 
