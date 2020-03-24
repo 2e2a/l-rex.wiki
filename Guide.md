@@ -108,7 +108,7 @@ If you choose pseudo-randomization or randomization, L-Rex will generate four (p
 
 When the questionnaires are ready, you can test the study using the "link for testing" on the dashboard. Test trials will be saved, but not included in the final result files for download. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
 
-After testing, you can publish the study on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one).
+After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (to make sure that the result file never contains data obtained by different methods).
 
 ## 8. View/download the results
 
@@ -117,3 +117,7 @@ You can view and/or download the results at any point once at least one particip
 The summarized results can be aggregated by subject, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
 
 In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, and the questionnaire status (how many of the questions are already answered).
+
+The data in the result file is anonymous. Subject-related data can be downloaded it a separate file. It contains demographic data (if demographic questions were included) and the mapping between subject numbers and IDs (if IDs were used). To make sure that no personalized data is stored unnecessarily, delete the file with the subject-related data when it is not needed anymore.
+
+After collecting the data, set the study status to "finished". Now it will not be publically available anymore. A finished study can be archived: in the process of archiving, you will download a set of files containing the study settings, materials, and results for your records, and the study will be deleted from the server. You can re-create a study in L-Rex from a saved archive file.
