@@ -28,7 +28,9 @@ Click on "Add" to provide another question.
 
 By default, the same question texts, scale labels, and legends will be displayed for all items in your study. The default can be overwritten for individual items; see [section on adding items](https://github.com/2e2a/l-rex/wiki/Guide#4-add-items) for details.
 
-You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants on the first page of the questionnaire. You also need to provide an outro text, which will be presented on the last page of the questionnaire. For both texts, you can optionally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text (allowing for special formatting like italics or boldface).
+You will also have to specify the task instructions: explain to your participants what they have to do in your study. The instructions will be presented to participants before they start the questionnaire. You also need to provide an intro and outro text, which will be presented on the first/last page of the questionnaire. For both texts, you can optionally use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) to create rich text (allowing for special formatting like italics or boldface).
+
+You can also add one or more demographic questions (e.g., for age, native language(s), etc.); see section [8](https://github.com/2e2a/l-rex/wiki/Guide#8-viewdownload-the-results) for further information on how demographic data is handled in L-Rex.
 
 
 ## 3. Create materials
