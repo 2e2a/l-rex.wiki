@@ -10,9 +10,9 @@ When you create a study, you have to set the following properties:
 * The title of the study.
 * The item type: Your items can either be (i) plain text, (ii) rich text with [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) (allowing for special formatting like italics or boldface) or (iii) audio files. If you want to use audio files, you have to host them somewhere yourself (audio file hosting is not provided by L-Rex).
 
-Additionally, you can also use the following optional settings:
+Additionally, you can also use the following optional settings restricting participation:
 * Password: You can set a password for your study. The participants will need to enter the password to access the questionnaire.
-* ID: Enable this option if you want your participants to enter some means of identification at the beginning of the experiment (e.g., a number, a code, a name).
+* ID: For fully anonymous participation, choose the option "no participant IDs" (default). If you want participants to enter an ID that they receive independently (e.g., a number/code/name from an external participant recruitment platform) at the beginning of the questionnaire, choose the option "Participants are asked to enter an ID". The third option is to have L-Rex automatically generate a unique identifier (code) for each participant. It will be displayed at the end of the questionnaire and can be used e.g. as proof of participation.
 * End date: You can set a final date for participation. After that date, the study will no longer be available to the participants.
 * Maximal number of participants: You can set a limit for participants. After that number of participants has completed the study, it will no longer be available.
 
@@ -52,7 +52,7 @@ There are two special types of material sets:
 ### General restrictions
 
 Items need to be numbered consecutively, starting with 1.  
-Condition labels can be any string of characters/numbers (e.g., "a", "b", "c" / "cond1", "cond2", "cond3" etc.).
+Condition labels can be any string of characters and/or numbers (e.g., "a", "b", "c" / "cond1", "cond2", "cond3" etc.).
 
 ### Adding text items manually
 
@@ -68,7 +68,7 @@ It is possible to have more than one audio link per item. In this case, enter th
 
 Additionally, you can also provide a description for each audio item (optional), which will be presented above the audio file(s). You can use [Markdown](https://en.wikipedia.org/wiki/Markdown#Example) for special formatting.
 
-### Adding text/audio items by uploading a CSV file.
+### Adding text/audio items by uploading a CSV file
 
 As an alternative to adding the items manually, you can upload a file containing the texts/links. Your CSV file needs to contain at least the following columns: item number, condition, and content (either a text or a link to an audio file). The following characters can be used as column delimiters: colon, semicolon, comma, space, or tab.
 
@@ -108,7 +108,7 @@ If you choose pseudo-randomization or randomization, L-Rex will generate four (p
 
 When the questionnaires are ready, you can test the study using the "link for testing" on the dashboard. Test trials will be saved, but not included in the final result files for download. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
 
-After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (to make sure that the result file never contains data obtained by different methods).
+After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (this is to make sure that a single result file never contains data obtained by different methods).
 
 ## 8. View/download the results
 
@@ -116,7 +116,7 @@ You can view and/or download the results at any point once at least one particip
 
 The summarized results can be aggregated by subject, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
 
-In the list of individual results, you will also find information about the participation time, the questionnaire version that was presented to each participant, and the questionnaire status (how many of the questions are already answered).
+In the list of individual results, you will also find information about the participation time and duration, the questionnaire version that was presented to each participant, and the questionnaire status (how many of the questions are already answered).
 
 The data in the result file is anonymous. Subject-related data can be downloaded it a separate file. It contains demographic data (if demographic questions were included) and the mapping between subject numbers and IDs (if IDs were used). To make sure that no personalized data is stored unnecessarily, delete the file with the subject-related data when it is not needed anymore.
 
