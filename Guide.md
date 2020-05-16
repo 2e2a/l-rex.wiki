@@ -11,7 +11,7 @@ You will find more information on the individual steps below in this Wiki. You w
 
 After setting up and testing your study, you can set its status from draft to **published**. Now it will be publically available and you can send out the link and collect results from participants.
 
-When you have collected the desired amount of data, you can set the study status to **finished**. It will not be publically available anymore and you can download everything you need. The final step is archiving the study. (Note: the archiving feature is not fully implemented yet, there might be errors at this step.)
+When you have collected the desired amount of data, you can set the study status to **finished**. It will not be publically available anymore and you can download everything you need. The final step is archiving the study. (Note: the archiving feature is not fully implemented yet, there might be errors when archiving, copying, and restoring studies.)
 
 You can always go back to a prior phase if you need to adjust something. Depending on the progress of your study, this can require interim saving and removing of the current results (prompted by a warning) to avoid creating inconsistencies by post-hoc changes.
 
@@ -139,4 +139,4 @@ In the list of individual results, you will also find information about the part
 
 The data in the result file is anonymous. Participant-related data can be downloaded it a separate file. It contains demographic data (if demographic questions were included), the mapping between participant numbers and IDs (if IDs were used), and participation times (when the trial started/ended and how long it took). To make sure that no personalized data is stored unnecessarily, delete the file with the participant-related data when it is not needed anymore.
 
-After collecting the data, set the study status to "finished". Now it will not be publically available anymore. A finished study can be archived: in the process of archiving, you will download a set of files containing the study settings, materials, and results for your records, and the study will be deleted from the server. You can re-create a study in L-Rex from a saved archive file. (Note: the archiving feature is not fully implemented yet, there might be errors during archiving, copying, and re-storing studies.)
+After collecting the data, set the study status to "finished". Now it will not be publically available anymore. A finished study can be archived: in the process of archiving, you will download a set of files containing the study settings, materials, and results for your records, and the study will be deleted from the server. You can re-create a study in L-Rex from a saved archive file. (Note: the archiving feature is not fully implemented yet, there might be errors when archiving, copying, and restoring studies.)
