@@ -117,13 +117,19 @@ A questionnaire is the ordered list of stimuli that an individual participant wi
 
 If you choose pseudo-randomization or randomization, L-Rex will generate four (pseudo-)randomized permutations per questionnaire version required by the design. For example, three conditions distributed in a Latin square design will require three questionnaire versions, and thus a total of 12 questionnaires will be generated (4x3 = 12).
 
-## 7. Test and publish the study
+## 7. Add contact information and consent form
+
+You need to provide your name and e-mail address. This information will be displayed during participation in case someone encounters a problem or has questions about the study.
+
+You also need to provide a consent form. It will be shown before the study begins. Participants will only be able to access the questionnaire after agreeing to this form. The form should inform participants about the purpose of the study, any special conditions or risks of participation, and how their data will be processed and saved. 
+
+## 8. Test and publish the study
 
 When the questionnaires are ready, you can test the study using the "link for testing" on the dashboard. Test trials will be saved, but not included in the final result files for download. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
 
 After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (this is to make sure that a single result file never contains data obtained by different methods).
 
-## 8. View/download the results
+## 9. View/download the results
 
 You can view and/or download the results at any point once at least one participant completed their questionnaire. 
 
