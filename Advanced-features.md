@@ -36,6 +36,6 @@ If you specify multiple questions for your study, they will always be presented 
 
 # 4. Feedback (beta)
 
-Note: this feature has not been fully tested yet, you might encounter errors.
+Note: this is the latest feature that has been added, please contact us if you encounter errors.
 
 Sometimes it can be useful to give the participants feedback (e.g. during an example or training phase at the beginning of the study, to make sure that the task was understood as intended). You can enable the feedback feature in the "Advanced options". Then, you will be able to set a text per item that will be shown when the participant chooses a specific rating. When that happens, the participant will not proceed to the next page upon submitting the rating, but will stay on the same page, and the message "Please note the following feedback" (text can be customized in the study settings) will be displayed. The participant then gets the chance to change the rating and will be able to proceed to the next page.
