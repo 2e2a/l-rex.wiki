@@ -20,7 +20,15 @@ When blocks are enabled and you generate questionnaires, you can adjust the rand
 
 # 2. Custom item lists and questionnaires
 
-Instead of using a Latin Square Design or presenting all items to all participants, you can also specify your own distribution across lists. To do this, use the "Upload custom CSV" function instead of "Generate lists". The same option exists for uploading custom questionnaire lists instead of generating them.
+Instead of using a Latin Square Design or presenting all items to all participants, you can also specify your own distribution across lists. To do this, use the "Upload custom CSV" function instead of "Generate lists". The CSV file should have a column specifying the list number and a column containing the actual list of items (separated by commas), e.g.:
+
+    list;items  
+    1;1b,2c,3d,4a  
+    2;1c,2d,3a,4b
+    3;1d,2a,3b,4c  
+    4;1a,2b,3c,4d
+
+The same option exists for uploading custom questionnaire lists instead of generating them.
 
 # 3. Randomizing question order
 
