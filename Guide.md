@@ -83,7 +83,7 @@ Additionally, you can also provide a description for each audio item (optional),
 
 ### Adding text/audio items by uploading a CSV file
 
-As an alternative to adding the items manually, you can upload a file containing the texts/links. Your CSV file needs to contain at least the following columns: item number, condition, and content (either a text or a link to an audio file). The following characters can be used as column delimiters: colon, semicolon, comma, space, or tab. Enclose the cells containing strings (condition, content) by quotation marks (if you use LibreOffice/OpenOffice Calc to make your file, the quotation marks can be added automatically when saving as csv). The content cell can also include linebreaks.
+As an alternative to adding the items manually, you can upload a file containing the texts/links. Your CSV file needs to contain at least the following columns: item number, condition, and content (either a text or a link to an audio file). The following characters can be used as column delimiters: colon, semicolon, comma, space, or tab. Cells containing strings (condition, content) can optionally be enclosed by quotation marks (if you use LibreOffice/OpenOffice Calc to make your file, the quotation marks can be added automatically when saving as csv). If the content cell contains the delimiter symbol or linebreaks, enclosing it by quotation marks is obligatory.
 
 Example of what the CSV file should look like (with ; as delimiter):
 
