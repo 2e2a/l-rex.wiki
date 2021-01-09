@@ -125,15 +125,15 @@ You also need to provide a consent form. It will be shown before the study begin
 
 ## 8. Test and publish the study
 
-When the questionnaires are ready, you can test the study using the "link for testing" on the dashboard. Test trials will be saved, but not included in the final result files for download. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
+When the questionnaires are ready, you can test the study using the "link for testing" on the dashboard. Test trials will be saved, but not included in the final result files for download, but they will be listed individually in the "Trials" view. It is recommended to check here whether all information is stored correctly before publishing the study. During test trials, you can jump to later parts of the questionnaire by adjusting the number in the URL (this is disabled in real trials).
 
-After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (this is to make sure that a single result file never contains data obtained by different methods).
+After testing, you can set the study status to "published" on the dashboard page. Now it will be publically available and you will find a "link for participants" on the dashboard. Send this link to your participants (along with the password, if you set one). While the study is in "published" mode, editing it is limited. To make changes to your study, set the status to "draft" again. For some changes, it is also necessary to save and delete the results first (this is to make sure that a single result file never accidentally lumps together data obtained by different methods).
 
 ## 9. View/download the results
 
 You can view and/or download the results at any point once at least one participant completed their questionnaire. 
 
-The summarized results can be aggregated by participant, item, or both. There is also the option to download the complete (non-aggregated) result table as a CSV file.
+The summarized results are always shown aggregated by condition, and they can additionally be aggregated by participant or item. You can also download the complete (non-aggregated) result table as a CSV file.
 
 In the list of individual results, you will also find information about the participation time and duration, the questionnaire version that was presented to each participant, and the questionnaire status (how many of the questions are already answered).
 
