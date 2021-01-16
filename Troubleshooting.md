@@ -17,7 +17,7 @@ If the CSV upload of items, lists, or questionnairs does not work, check the fol
   item;condition;content;question  
   1;a;Peter likes Mary.;How acceptable is this sentence?  
   1;b;Peter Mary likes.;How acceptable is this sentence?  
-  1;c;Likes Peter Mary.;How acceptable is this sentence?
+  1;c;Likes Peter Mary.;How acceptable is this sentence?  
   1;d;Does Peter like Mary?;How acceptable is this question?
 
 * If a cell contains the delimiter character or a line break, make sure it is enclosed by quotation marks, e.g.:  
@@ -27,7 +27,7 @@ If the CSV upload of items, lists, or questionnairs does not work, check the fol
   1;b;"Does Peter like Mary?  
   Yes, and he likes Sue, too."
 
-* When creating your CSV file with LibreOffice Calc, there is the option to automatically out quotation marks around all cells containing text: "Save as... CSV" --> check the box "Edit filter settings" --> check the box "Quote all text cells". See also the [https://help.libreoffice.org/3.5/Common/Export_text_files](LibreOffice Wiki). This helps to avoid potential problems with delimiters and line breaks.
+* When creating your CSV file with LibreOffice Calc, there is the option to automatically out quotation marks around all cells containing text: "Save as... CSV" --> check the box "Edit filter settings" --> check the box "Quote all text cells". See also the [LibreOffice Wiki](https://help.libreoffice.org/3.5/Common/Export_text_files). This helps to avoid potential problems with delimiters and line breaks.
 
 * If you create your CSV file with LibreOffice or a similar spreadsheet software, it is recommended to check with a text editor whether the file was saved as intended and everything looks as described above.
 
