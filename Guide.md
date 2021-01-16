@@ -88,10 +88,10 @@ As an alternative to adding the items manually, you can upload a file containing
 Example of what the CSV file should look like (with ; as delimiter):
 
     item;condition;content  
-    1;"a";"Peter likes Mary."  
-    1;"b";"Peter Mary likes."  
-    2;"a";"John likes Sue."  
-    2;"b";"John Sue likes."
+    1;a;Peter likes Mary.  
+    1;b;Peter Mary likes.  
+    2;a;John likes Sue.  
+    2;b;John Sue likes.
 
 In addition, you can optionally provide individual questions, scale labels, and legends for each item by adding further columns. For audio items, you can also provide a column for the description. If you are using any of the optional columns, enclose the strings in them by quotation marks, too.
 
