@@ -11,6 +11,7 @@ If the CSV upload of items, lists, or questionnairs does not work, check the fol
   1;b;Peter Mary likes.  
   2;a;John likes Sue.  
   2;b;John Sue likes.
+
 * If you have an additional column, e.g., for item-specific questions, make sure that the cell is present in all lines, even if you want to change the default question only in a few cases:  
   
   item;condition;content;question  
@@ -26,8 +27,11 @@ If the CSV upload of items, lists, or questionnairs does not work, check the fol
   1;b;"Does Peter like Mary?  
   Yes, and he likes Sue, too."
 
-If the upload still fails, you can send us an e-mail with the CSV file so that we can check what goes wrong.
+* When creating your CSV file with LibreOffice Calc, there is the option to automatically out quotation marks around all cells containing text: "Save as... CSV" --> check the box "Edit filter settings" --> check the box "Quote all text cells". See also the [https://help.libreoffice.org/3.5/Common/Export_text_files](LibreOffice Wiki). This helps to avoid potential problems with delimiters and line breaks.
 
+* If you create your CSV file with LibreOffice or a similar spreadsheet software, it is recommended to check with a text editor whether the file was saved as intended and everything looks as described above.
+
+If the upload still fails, you can send us an e-mail with the CSV file so that we can check what goes wrong.
 
 ## There is something I cannot edit.
 
