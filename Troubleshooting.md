@@ -35,4 +35,5 @@ If the upload still fails, you can send us an e-mail with the CSV file so that w
 
 ## There is something I cannot edit.
 
-...
+What you can edit depends on the status (draft / published / finished) and what parts of the study have already been created, e.g., whether questionnaires were already generated and whether there are already results. In most cases, if something is deactivated in one of the edit forms, you will see a message telling you what you would need to do to change it (e.g., delete the questionnaire or remove any results).
+
