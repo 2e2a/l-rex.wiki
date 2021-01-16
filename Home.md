@@ -5,3 +5,5 @@ Welcome to L-Rex, a free and open-source platform for creating and running lingu
 [Step-by-step guide: how to create a rating experiment](Guide)
 
 [Advanced features](Advanced-features)
+
+[Troubleshooting](Troubleshooting)
