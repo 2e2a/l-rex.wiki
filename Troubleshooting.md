@@ -49,4 +49,4 @@ This is because these changes would potentially make the structure of newly crea
 * download the current results and save them on your computer
 * delete all trials in L-Rex
 * make the required changes to the study
-* continue collecting results; they will then be stored in a new file
+* continue collecting results (note that when you then download the results again, the file will only contain the new results collected after the change to the study was made)
