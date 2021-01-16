@@ -37,13 +37,13 @@ If the upload still fails, you can send us an e-mail with the CSV file so that w
 
 What you can edit depends on the status (draft / published / finished) and what parts of the study have already been created, e.g., whether questionnaires were already generated and whether there are already results. In most cases, if something is deactivated in one of the edit forms, you will see a message telling you what you would need to do to change it (e.g., set the study status to draft and delete the questionnaires).
 
-For example, once you generate questionnaires, you will not be able to change any settings that have to do with blocks, because this would 
+For example, once you generate questionnaires, you will not be able to change any settings that have to do with blocks.
 
 Once you collect results, the editing options will be highly limited. You will not be able to edit...
 * questions
 * materials
 * questionnaires
-* most study setting
+* most study settings
 
 This is because these changes would potentially make the structure of newly created results incompatible with the ones that already have been saved and thus invalidate the result file. To solve this...
 * download the current results and save them on your computer
