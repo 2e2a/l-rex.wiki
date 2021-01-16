@@ -15,5 +15,5 @@ Navigation
   * [1. Blocks](https://github.com/2e2a/l-rex/wiki/Advanced-features#1-blocks)
   * [2. Custom item lists and questionnaires](https://github.com/2e2a/l-rex/wiki/Advanced-features#2-custom-item-lists-and-questionnaires)
   * [3. Randomizing question order](https://github.com/2e2a/l-rex/wiki/Advanced-features#3-randomizing-question-order)
-  * [4. Feedback](https://github.com/2e2a/l-rex/wiki/Advanced-features#4-feedback)
+  * [4. Feedback (beta)](https://github.com/2e2a/l-rex/wiki/Advanced-features#4-feedback)
 * [Troubleshooting](https://github.com/2e2a/l-rex/wiki/Troubleshooting)
