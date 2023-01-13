@@ -6,4 +6,6 @@ Welcome to L-Rex, a free and open-source platform for creating and running lingu
 
 [Advanced features](Advanced-features)
 
+[Formatting using Markdown](Markdown)
+
 [Troubleshooting](Troubleshooting)
