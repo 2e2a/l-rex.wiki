@@ -6,7 +6,7 @@ Navigation
   * [2. Questions and instructions](https://github.com/2e2a/l-rex/wiki/Guide#2-add-questions-and-task-instructions)
   * [3. Materials](https://github.com/2e2a/l-rex/wiki/Guide#3-create-an-experiment)
   * [4. Items](https://github.com/2e2a/l-rex/wiki/Guide#4-add-items)
-  * [5. Validation and lists](https://github.com/2e2a/l-rex/wiki/Guide#5-create-lists)
+  * [5. Validation and lists](https://github.com/2e2a/l-rex/wiki/Guide#5-validate-the-items-and-create-lists)
   * [6. Questionnaires](https://github.com/2e2a/l-rex/wiki/Guide#6-create-questionnaires)
   * [7. Consent form](https://github.com/2e2a/l-rex/wiki/Guide#7-add-contact-information-and-consent-form)
   * [8. Test and publish](https://github.com/2e2a/l-rex/wiki/Guide#8-test-and-publish-the-study)
